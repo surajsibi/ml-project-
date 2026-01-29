@@ -1,0 +1,7 @@
+[
+  {"type": "create", "path": "/tmp/x.locked", "extension": "locked", "entropy": 7.9, "timestamp": 1000},
+  {"type": "rename", "path": "/docs/file.docx", "extension_changed": true, "timestamp": 1001},
+  {"type": "modify", "path": "/docs/file.docx", "entropy": 7.95, "timestamp": 1002},
+  {"type": "rename", "path": "/photos/img.jpg", "extension_changed": true, "timestamp": 1003},
+  {"type": "modify", "path": "/photos/img.jpg", "entropy": 7.98, "is_canary": true, "timestamp": 1004}
+]
